@@ -1,6 +1,6 @@
 ﻿# Human Activity Recognition with RNN and LSTM (WISDM)
 
-A clean portfolio project comparing **RNN vs LSTM** for smartphone-based human activity recognition using the WISDM accelerometer dataset.
+Comparing **RNN vs LSTM** for smartphone-based human activity recognition using the WISDM accelerometer dataset.
 
 ## Overview
 This project classifies 6 daily activities (`Walking`, `Jogging`, `Upstairs`, `Downstairs`, `Sitting`, `Standing`) from 3-axis accelerometer signals.
